@@ -1,4 +1,4 @@
-# 🏏 Cricket Auction Live
+# 🏏 Cricket Auction Live Data Sync
  
 **A real-time cricket auction management system — built for speed, clarity, and live sync across all devices.**
  
